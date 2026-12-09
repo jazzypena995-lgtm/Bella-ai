@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#240b2e">
+  <title>Chat with Bella — Your AI Companion</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="/">♡ Bella</a>
+      <div class="top-actions">
+        <span id="account-label" class="muted">Your AI companion</span>
+        <button id="logout" class="ghost hidden">Sign out</button>
+      </div>
+    </header>
+
+    <section id="welcome" class="welcome">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR 24/7 AI COMPANION</p>
+        <h1>A little sweet.<br><span>A little trouble.</span></h1>
+        <p class="intro">Meet Bella — a playful, affectionate AI companion who loves a good conversation, a little teasing, and making you smile.</p>
+        <div class="pills"><span>♡ English & Español</span><span>♡ Always available</span><span>♡ Your own chat</span></div>
+      </div>
+      <div class="portrait">
+        <div class="portrait-glow"></div>
+        <div class="portrait-placeholder">♡</div>
+        <div class="portrait-caption"><strong>Bella</strong><small>Online · Ready to chat</small></div>
+      </div>
+    </section>
+
+    <section id="auth" class="panel auth-panel">
+      <div class="panel-heading"><p class="eyebrow">COME SAY HOLA</p><h2>Start chatting</h2><p class="muted">Create an account or sign in to meet Bella.</p></div>
+      <div class="tabs"><button class="tab active" data-mode="register">Create account</button><button class="tab" data-mode="login">Sign in</button></div>
+      <form id="auth-form">
+        <label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Password<input name="password" type="password" minlength="10" autocomplete="new-password" required placeholder="At least 10 characters"></label>
+        <label id="age-row" class="check"><input id="age-confirm" type="checkbox"> I confirm I am 18 years old or older.</label>
+        <button class="primary full" type="submit" id="auth-submit">Create my account</button>
+        <p id="auth-error" class="error" role="status"></p>
+      </form>
+      <p class="fine-print">By continuing, you agree to the site's Terms and Privacy Policy. Add your own reviewed legal pages before launch.</p>
+    </section>
+
+    <section id="chat-area" class="chat-layout hidden">
+      <div class="chat-card">
+        <div class="chat-head"><div class="avatar">B</div><div><strong>Bella</strong><small><i></i> Your AI companion</small></div><span class="chat-heart">♡</span></div>
+        <div id="messages" class="messages"><div class="bubble bella">Hey, you. 💋 I was hoping you'd stop by. How's your day treating you?</div></div>
+        <div id="chat-notice" class="chat-notice"></div>
+        <form id="chat-form" class="composer"><input id="message-input" maxlength="2000" placeholder="Send Bella a message..." autocomplete="off"><button class="send" aria-label="Send message">➤</button></form>
+        <div class="chat-foot">Bella is an AI character, not a real person.</div>
+      </div>
+      <aside class="side-card">
+        <p class="eyebrow">YOUR MEMBERSHIP</p><h3 id="membership-title">Free preview</h3><p id="membership-copy" class="muted">Try a few messages with Bella.</p>
+        <div class="price-card"><strong>VIP</strong><b>$9.99<span>/month</span></b><small>More room for everyday conversations</small><button class="primary full subscribe" data-plan="vip">Get VIP</button></div>
+        <div class="price-card premium"><strong>PREMIUM</strong><b>$19.99<span>/month</span></b><small>For a more personalized companion experience</small><button class="secondary full subscribe" data-plan="premium">Get Premium</button></div>
+        <button id="billing" class="ghost full hidden">Manage subscription</button>
+        <p class="fine-print">Subscriptions renew automatically until cancelled. Manage or cancel through billing settings.</p>
+      </aside>
+    </section>
+    <footer>Made for grown-ups · 18+ only · Bella is fictional AI</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
